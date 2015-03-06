@@ -1,16 +1,3 @@
-————————————————————————————————————————————————————————
-ORGANIZATION API																					
-
-Vi försöker se till att svar på frågor som vi får
-besvaras i "produktinformation"- och "technical 
-description"-dokumentationen. Vi har i detta "FAQ"-
-dokument listat några frågor där vi känner att frågorna 
-och svaren kan vara ett bra komplement till den övriga
-dokumentationen.
-————————————————————————————————————————————————————————
-
-
-
 Fråga 1:
 - Hur kan man hitta skolor och skolenheter i XML-
 informationen som fås via en "Complete export" från 
