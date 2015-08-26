@@ -10,3 +10,19 @@ Fråga 2:
 
 Svar 2: 
 - Det är inte säkert. Alla elever som har en relation till en klass är placerade i klassen och de flesta är normalt sett med i all klassundervisning. För att veta säkert vilken undervisning en elev deltar i, kika i ämnesplan eller studieplan.
+
+Fråga 3:
+- I organisationen som kan hämtas via Organization API används ett antal olika roller. Vad är motsvarigheten till dessa roller i Lifecare?
+
+Svar 3:
+- **Instructor** motsvaras av personal med ämne/kurs-aktivitet i klass eller undervisningsgrupp.  
+- **Mentor** motsvaras av mentor i mentorsgrupp eller mentor i elevs placering i klass
+- **Administrator** motsvaras av personal med aktivitet, utan ämne/kurs, i klass eller undervisningsgrupp. 
+- **Guardian** motsvaras av vårdnadshavare för en elev. Vårdnadshavare visas bland elevens kontakter.
+- **Contact** motsvaras av kontakt för en elev. Kontakter visas bland elevens kontakter. 
+- **Other Responsible** motsvaras av annan ansvarig för en elev. Annan ansvarig visas bland elevens kontakter.
+- **Child** motsvaras av barn i pedagogisk omsorg, förskola eller fritids
+- **Student** motsvaras av elev i förskoleklass, grundskolan, gymnasieskolan eller vuxenskolan
+- **GradeAuthority** motsvaras av lärare som har markerats som betygsättande
+- **Principal** motsvaras av rektor på skolenhet
+
