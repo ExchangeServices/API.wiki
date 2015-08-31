@@ -26,3 +26,9 @@ Svar 3:
 - **GradeAuthority** motsvaras av lärare som har markerats som betygsättande
 - **Principal** motsvaras av rektor på skolenhet
 
+Fråga 4:
+- Vilken personal skickas inte via Organization API och hur får jag tag på denna personal? 
+
+Svar 4:
+- Ej undervisande personal, så som Studie- och yrkesvägledare (SYV), skolsköterska, vaktmästare, etc kan inte hämtas via Organization API. Denna personal kan hämtas via Employee API.
+
