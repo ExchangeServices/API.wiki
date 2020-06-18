@@ -9,7 +9,7 @@ Leta upp den enhet som du är ute efter.
 
 Det **id** du är ute efter, ligger i elementet \<group\>\<sourcedid\>\<id\>.
 
-Exempel för att hitta **Förskola Pysslingen**:
+Exempel för att hitta **id** för **Förskola Pysslingen**:
 
 ```
   <group>
