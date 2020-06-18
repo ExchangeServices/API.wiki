@@ -2,13 +2,13 @@ Welcome to the API wiki!
 
 ## FAQ
 
-där vi har några frågor med svar [listade](FAQ.md).
+där vi har några frågor med svar [listade](FAQ).
 
 ## Tips and Tricks
 
-[Hur man hittar ett id på en enhet](FindeIdForUnit.md)
+[Hur man hittar ett id på en enhet](FindIdForUnit)
 
-[Livscykel för ExtraAttributes i Person API](ExtraAttributesLifecycle.md)
+[Livscykel för ExtraAttributes i Person API](ExtraAttributesLifecycle)
 
 
 
