@@ -10,6 +10,10 @@ där vi har några frågor med svar [listade](FAQ).
 
 [Livscykel för ExtraAttributes i Person API](ExtraAttributesLifecycle)
 
+[Uppdatera kontaktuppgifter via Person API v2](UpdateContactInformationUsingPersonAPI)
+
+
+
 
 
 
