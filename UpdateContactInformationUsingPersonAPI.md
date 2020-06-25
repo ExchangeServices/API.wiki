@@ -29,4 +29,18 @@ Lägg till så många personer som önskas uppdatering på.
 
 Företrädesvis så använder man varianten med <code>\<userid useridtype="GUID"></code> för att undvika att skicka personnummer i nyttolasten.
 
+De kontaktuppgifter som kan uppdateras är:
+```
+
+    <tel teltype="Voice">010-101010</tel>
+    <tel teltype="Mobile">070-101010</tel>
+    <tel teltype="Work">010-202020</tel>
+    <emailhome>z.y@c.com</emailhome>
+    <emailworkschool>z.y@c.com</emailworkschool>
+    <emailworkschool2>z.y@c.com</emailworkschool2>
+
+```
+
+De kontaktuppgifter som skickas med, kommer att uppdatera Tieto Education.
+
 Anropa Person API:ets funktion <code>UpdateContactInformation</code> med ovanstående fil som Body i anropet.
