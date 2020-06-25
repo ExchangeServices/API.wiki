@@ -32,12 +32,12 @@ Företrädesvis så använder man varianten med <code>\<userid useridtype="GUID"
 De kontaktuppgifter som kan uppdateras är:
 ```
 
-    <tel teltype="Voice">010-101010</tel>
-    <tel teltype="Mobile">070-101010</tel>
-    <tel teltype="Work">010-202020</tel>
     <emailhome>z.y@c.com</emailhome>
     <emailworkschool>z.y@c.com</emailworkschool>
     <emailworkschool2>z.y@c.com</emailworkschool2>
+    <tel teltype="Voice">010-101010</tel>
+    <tel teltype="Mobile">070-101010</tel>
+    <tel teltype="Work">010-202020</tel>
 
 ```
 
