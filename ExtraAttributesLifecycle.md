@@ -64,7 +64,7 @@ med den eller de **ExtraAttributes** man vill uppdatera, och i dessa data **mås
 </person-root>
 ```
 
-EPPN lagras i extraattribute **eduPersonPrincipalName**. För att skapa ett extraattribute med EPPN _agm00341.afkw7p9x@huvudman.se_, service _EntraID_ för en person identifierad med GUID nedan, anropa **CreateExtraAttributes **enligt tidigare exempel och indata enligt nedanstående.
+EPPN lagras i extraattribute **eduPersonPrincipalName**. För att skapa ett extraattribute med EPPN _agm00341.afkw7p9x@huvudman.se_, service _EntraID_ för en person identifierad med GUID nedan, anropa **CreateExtraAttributes** enligt tidigare exempel och indata enligt nedanstående.
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <person xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://open.tieto.com/edu/person/v4">
