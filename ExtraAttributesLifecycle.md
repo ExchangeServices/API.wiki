@@ -8,13 +8,13 @@ Förutsättningen är att personen inte har något **Extra Attribute** med "AD" 
 
 Den applikation som ansvarig för att hantera dessa **Extra Atttributes** med värdet "AD" i **service**, börjar med att skapa ett **Extra Attribute** för aktuell person, genom att anropa 
 ```
-   LES/Person/v2/Person/CreateExtraAttributes?LicenseKey=xxx
+   LES/Person/v4/Person/CreateExtraAttributes?LicenseKey=xxx
 ```
 med data för en person, inklusive ett element \<extraattribute>, typ
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
-<person xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://open.tieto.com/edu/person/v2">
+<person xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://open.tieto.com/edu/person/v4">
   <userid useridtype="PID">19600807TF10</userid>
   <extraattribute>
 	<service>AD</service>
@@ -39,14 +39,14 @@ Detta **id** använder man sig av i fortsättningen om man vill läsa av, uppdat
 
 För att läsa eller ta bort, används:
 ```
-   LES/Person/v2/Person/GetExtraAttributes?attributeId={7e86d443-34fd-442f-8309-b1e92a5fa7da}&LicenseKey=xxx
+   LES/Person/v4/Person/GetExtraAttributes?attributeId={7e86d443-34fd-442f-8309-b1e92a5fa7da}&LicenseKey=xxx
 
-   LES/Person/v2/Person/DeleteExtraAttributes?attributeId={7e86d443-34fd-442f-8309-b1e92a5fa7da}&LicenseKey=xxx
+   LES/Person/v4/Person/DeleteExtraAttributes?attributeId={7e86d443-34fd-442f-8309-b1e92a5fa7da}&LicenseKey=xxx
 ```
 
 För uppdatering används:
 ```
-   LES/Person/v2/Person/UpdateExtraAttributes?LicenseKey=xxx
+   LES/Person/v4/Person/UpdateExtraAttributes?LicenseKey=xxx
 ```
 med den eller de **ExtraAttributes** man vill uppdatera, och i dessa data **måste** **attributeid** vara med, men värdet på **service** kan man utelämna, då det inte går att ändra:
 ```
@@ -64,4 +64,14 @@ med den eller de **ExtraAttributes** man vill uppdatera, och i dessa data **mås
 </person-root>
 ```
 
-
+EPPN lagras i extraattribute **eduPersonPrincipalName**. För att skapa ett extraattribute med EPPN _agm00341.afkw7p9x@huvudman.se_, service _EntraID_ för en person identifierad med GUID nedan, anropa **CreateExtraAttributes **enligt tidigare exempel och indata enligt nedanstående.
+```
+<?xml version="1.0" encoding="utf-8"?>
+<person xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://open.tieto.com/edu/person/v4">
+  <userid useridtype="GUID">{F0E0F0C3-703F-4A0F-8EB0-434CB23AC6B6}</userid>
+  <extraattribute>
+	<service>EntraID</service>
+	<eduPersonPrincipalName>agm00341.afkw7p9x@huvudman.se</eduPersonPrincipalName>
+  </extraattribute>
+</person>
+```
