@@ -8,10 +8,10 @@ Skapa en xml-fil med följande innehåll
 <person-root 
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
     xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
-    xmlns="http://open.tieto.com/edu/person/v2">
+    xmlns="http://open.tieto.com/edu/person/v4">
   <properties>
     <datetime>2020-02-20T12:00:00</datetime>
-    <datasource>Tieto Education</datasource>
+    <datasource>Edlevo</datasource>
     <type>PersonInfo</type>
   </properties>
   <person>
