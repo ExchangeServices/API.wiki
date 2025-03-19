@@ -1,4 +1,4 @@
-Att uppdatera en kontaktuppgift via Person API v2 görs på detta sätt.
+Att uppdatera en kontaktuppgift via Person API v4 görs på detta sätt.
 
 Skapa en xml-fil med följande innehåll
 
@@ -41,6 +41,6 @@ De kontaktuppgifter som kan uppdateras är:
 
 ```
 
-De kontaktuppgifter som skickas med, kommer att uppdatera Tieto Education.
+De kontaktuppgifter som skickas med, kommer att uppdatera Edlevo.
 
 Anropa Person API:ets funktion <code>UpdateContactInformation</code> med ovanstående fil som Body i anropet.
