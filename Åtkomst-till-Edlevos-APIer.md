@@ -20,7 +20,7 @@ Vi kommer att implementera JWT (Json Web Token) baserat på OAuth 2.0 som autent
 Denna metod används redan för våra SS12000 APIer och kommer att ersätta certifikatbaserad autentisering. Varför JWT? - JWT är enklare att hantera, stöder OAuth 2.0-standard och eliminerar komplexiteten med certifikatdistribution.
 
 # Driftas Edlevo lokalt/onpremise eller i vår molndrift?
-Vid lokal drift kan ni själva administrera accessen till Edlevos APIer.
+Vid lokal drift kan ni själva administrera accessen till Edlevos APIer. Vid molndrift kontaktar ni vår applikationssupport via ServiceNow för detta.
 
 ## Edlevo onpremise
 De flesta kunder har en konfiguration att externa API-anrop via internet har styrkt autentisering via klientcertifikatkrav medan interna API-anrop från lokalt nätverk accepterar anrop som autentiserar med API-licensnyckeln. Detta konfigureras i Lifecare Control Center.
