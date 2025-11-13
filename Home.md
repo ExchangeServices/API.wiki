@@ -12,8 +12,4 @@ där vi har några frågor med svar [listade](FAQ).
 
 [Uppdatera kontaktuppgifter via Person API v4](UpdateContactInformationUsingPersonAPI)
 
-
-
-
-
-
+[Åtkomst till Edlevos APIer](https://github.com/ExchangeServices/API/wiki/%C3%85tkomst-till-Edlevos-APIer)
