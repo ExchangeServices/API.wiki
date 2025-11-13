@@ -1,4 +1,4 @@
-Nedan beskrivs anrop mot Edlevos egna APIer, för Edlevos SS12000-gränssnitt gå längst ned på denna sida.
+Nedan beskrivs anrop mot Edlevos egna APIer, för Edlevos SS12000-gränssnitt gå [längst ned på denna sida](https://github.com/ExchangeServices/API/wiki/%C3%85tkomst-till-Edlevos-APIer#edlevos-ss12000-apier).
 
 ## OBS! Förändring avseende policys för SSL/TLS-certifikat
 
