@@ -78,5 +78,5 @@ EPPN lagras i extraattribute **eduPersonPrincipalName**. För att skapa ett extr
 
 För att hämta ID'ena på tidigare skapade extraAttribut använd 
 ```
-LES/Person/v4/Person/GetPersonInfo?PersonId=201101127825&extraAttributes=true&LicenseKey={{LicensKey}}
+LES/Person/v4/Person/GetPersonInfo?PersonId=20110112TF01&extraAttributes=true&LicenseKey={{LicensKey}}
 ```
