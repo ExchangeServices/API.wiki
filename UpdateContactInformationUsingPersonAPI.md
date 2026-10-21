@@ -1,4 +1,4 @@
-Att uppdatera en kontaktuppgift via Person API v4 görs på detta sätt.
+Att uppdatera en kontaktuppgift via Person API v6 görs på detta sätt.
 
 Skapa en xml-fil med följande innehåll
 
@@ -8,7 +8,7 @@ Skapa en xml-fil med följande innehåll
 <person-root 
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
     xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
-    xmlns="http://open.tieto.com/edu/person/v4">
+    xmlns="http://open.tieto.com/edu/person/v6">
   <properties>
     <datetime>2020-02-20T12:00:00</datetime>
     <datasource>Edlevo</datasource>
@@ -41,6 +41,6 @@ De kontaktuppgifter som kan uppdateras är:
 
 ```
 
-De kontaktuppgifter som skickas med, kommer att uppdatera Edlevo.
+De kontaktuppgifter som skickas med, kommer att uppdateras i Edlevo.
 
-Anropa Person API:ets funktion <code>UpdateContactInformation</code> med ovanstående fil som Body i anropet.
+Anropa Person API:ets funktion <code>UpdateContactInformation</code> via HTTP POST med ovanstående fil som Body i anropet.
